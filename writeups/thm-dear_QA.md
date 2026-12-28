@@ -1,6 +1,6 @@
 # TryHackMe - Dear QA 
 
-(challenge Reverse - medium)
+(challenge Reverse - Easy)
 
 **Date :** 28/12/2026  
 **Type :** Buffer overflow x86-64, ret2win  
