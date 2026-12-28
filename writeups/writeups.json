@@ -71,6 +71,14 @@
   "date": "2026-04-28",
   "file": "writeups/htb-support.md"
 },
+{
+  "platform": "TryHackMe",
+  "title": "Dear QA",
+  "difficulty": "Easy",
+  "os": None,
+  "date": "2026-12-28",
+  "file": "writeups/thm-dear_QA.md"
+},
   {
   "platform": "TryHackMe",
   "title": "VulnNet Active",
