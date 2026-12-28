@@ -75,7 +75,6 @@
   "platform": "TryHackMe",
   "title": "Dear QA",
   "difficulty": "Easy",
-  "os": None,
   "date": "2026-12-28",
   "file": "writeups/thm-dear_QA.md"
 },
