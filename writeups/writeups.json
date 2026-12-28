@@ -1,130 +1,130 @@
 [
-  {
-    "platform": "HackTheBox",
-    "title": "MakeSense",
-    "difficulty": "Medium",
-    "os": "Ubuntu 24.04.4 LTS",
-    "date": "2026-11-03",
-    "file": "writeups/htb-MakeSense.md"
-  },
-  {
-    "platform": "HackTheBox",
-    "title": "TombWatcher",
-    "difficulty": "Medium",
-    "os": "Windows Server 2019",
-    "date": "2024-12-23",
-    "file": "writeups/htb-tombwatcher.md"
-  },
-  {
-    "platform": "HackTheBox",
-    "title": "SmartHire",
-    "difficulty": "Medium",
-    "os": "Linux Ubuntu",
-    "date": "2026-05-23",
-    "file": "writeups/htb-SmartHire.md"
-  },
-  {
-    "platform": "HackTheBox",
-    "title": "Principal",
-    "difficulty": "Medium",
-    "os": "Linux",
-    "date": "2026-05-20",
-    "file": "writeups/htb-Principal.md"
-  },
-  {
-    "platform": "HackTheBox",
-    "title": "Kobold",
-    "difficulty": "Easy",
-    "os": "Linux",
-    "date": "2026-04-25",
-    "file": "writeups/htb-Kobold.md"
-  },
-  {
-    "platform": "HackTheBox",
-    "title": "ExpressWay",
-    "difficulty": "Easy",
-    "os": "Linux",
-    "date": "2025-10-11",
-    "file": "writeups/htb-ExpressWay.md"
-  },
-  {
-    "platform": "HackTheBox",
-    "title": "Planning",
-    "difficulty": "Easy",
-    "os": "Linux",
-    "date": "2025-09-21",
-    "file": "writeups/htb-Planning.md"
-  },
-  {
-    "platform": "HackTheBox",
-    "title": "Interpreter",
-    "difficulty": "Medium",
-    "os": "Linux",
-    "date": "2026-04-11",
-    "file": "writeups/htb-interpreter.md"
-  },
-  {
-    "platform": "HackTheBox",
-    "title": "Support",
-    "difficulty": "Easy",
-    "os": "Windows",
-    "date": "2026-04-28",
-    "file": "writeups/htb-support.md"
-  },
-  {
-    "platform": "TryHackMe",
-    "title": "Dear QA",
-    "difficulty": "Easy",
-    "os": "Linux",
-    "date": "2026-12-28",
-    "file": "writeups/thm-dear_QA.md"
-  },
-  {
-    "platform": "TryHackMe",
-    "title": "VulnNet Active",
-    "difficulty": "Medium",
-    "os": "Linux",
-    "date": "2025-06-16",
-    "file": "writeups/thm-vulnnetactive.md"
-  },
-  {
-    "platform": "TryHackMe",
-    "title": "Pyrat",
-    "difficulty": "Easy",
-    "os": "Linux",
-    "date": "2026-04-10",
-    "file": "writeups/thm-pyrat.md"
-  },
-  {
-    "platform": "TryHackMe",
-    "title": "LazyAdmin",
-    "difficulty": "Easy",
-    "os": "Linux",
-    "date": "2026-05-31",
-    "file": "writeups/thm-lazyadmin.md"
-  },
-  {
-    "platform": "TryHackMe",
-    "title": "Athena",
-    "difficulty": "Medium",
-    "os": "Linux",
-    "date": "2026-05-28",
-    "file": "writeups/thm-athena.md"
-  },
-  {
-    "platform": "TryHackMe",
-    "title": "WhiteRose",
-    "difficulty": "Easy",
-    "os": "Linux",
-    "date": "2025-01-22",
-    "file": "writeups/thm-whiterose.md"
-  },
-  {
-    "platform": "TryHackMe",
-    "title": "Franck & Herby",
-    "difficulty": "Medium",
-    "os": "Linux Ubuntu",
-    "date": "2026-07-05",
-    "file": "writeups/thm-Frank_and_Herby.md"
-  }
+    {
+        "platform": "HackTheBox",
+        "title": "MakeSense",
+        "difficulty": "Medium",
+        "os": "Ubuntu 24.04.4 LTS",
+        "date": "2026-11-03",
+        "file": "writeups/htb-MakeSense.md"
+    },
+    {
+        "platform": "HackTheBox",
+        "title": "TombWatcher",
+        "difficulty": "Medium",
+        "os": "Windows Server 2019",
+        "date": "2024-12-23",
+        "file": "writeups/htb-tombwatcher.md"
+    },
+    {
+        "platform": "HackTheBox",
+        "title": "SmartHire",
+        "difficulty": "Medium",
+        "os": "Linux Ubuntu",
+        "date": "2026-05-23",
+        "file": "writeups/htb-SmartHire.md"
+    },
+    {
+        "platform": "HackTheBox",
+        "title": "Principal",
+        "difficulty": "Medium",
+        "os": "Linux",
+        "date": "2026-05-20",
+        "file": "writeups/htb-Principal.md"
+    },
+    {
+        "platform": "HackTheBox",
+        "title": "Kobold",
+        "difficulty": "Easy",
+        "os": "Linux",
+        "date": "2026-04-25",
+        "file": "writeups/htb-Kobold.md"
+    },
+    {
+        "platform": "HackTheBox",
+        "title": "ExpressWay",
+        "difficulty": "Easy",
+        "os": "Linux",
+        "date": "2025-10-11",
+        "file": "writeups/htb-ExpressWay.md"
+    },
+    {
+        "platform": "HackTheBox",
+        "title": "Planning",
+        "difficulty": "Easy",
+        "os": "Linux",
+        "date": "2025-09-21",
+        "file": "writeups/htb-Planning.md"
+    },
+    {
+        "platform": "HackTheBox",
+        "title": "Interpreter",
+        "difficulty": "Medium",
+        "os": "Linux",
+        "date": "2026-04-11",
+        "file": "writeups/htb-interpreter.md"
+    },
+    {
+        "platform": "HackTheBox",
+        "title": "Support",
+        "difficulty": "Easy",
+        "os": "Windows",
+        "date": "2026-04-28",
+        "file": "writeups/htb-support.md"
+    },
+    {
+        "platform": "TryHackMe",
+        "title": "Dear QA",
+        "difficulty": "Easy",
+        "os": "Linux",
+        "date": "2026-12-28",
+        "file": "writeups/thm-dear_QA.md"
+    },
+    {
+        "platform": "TryHackMe",
+        "title": "VulnNet Active",
+        "difficulty": "Medium",
+        "os": "Linux",
+        "date": "2025-06-16",
+        "file": "writeups/thm-vulnnetactive.md"
+    },
+    {
+        "platform": "TryHackMe",
+        "title": "Pyrat",
+        "difficulty": "Easy",
+        "os": "Linux",
+        "date": "2026-04-10",
+        "file": "writeups/thm-pyrat.md"
+    },
+    {
+        "platform": "TryHackMe",
+        "title": "LazyAdmin",
+        "difficulty": "Easy",
+        "os": "Linux",
+        "date": "2026-05-31",
+        "file": "writeups/thm-lazyadmin.md"
+    },
+    {
+        "platform": "TryHackMe",
+        "title": "Athena",
+        "difficulty": "Medium",
+        "os": "Linux",
+        "date": "2026-05-28",
+        "file": "writeups/thm-athena.md"
+    },
+    {
+        "platform": "TryHackMe",
+        "title": "WhiteRose",
+        "difficulty": "Easy",
+        "os": "Linux",
+        "date": "2025-01-22",
+        "file": "writeups/thm-whiterose.md"
+    },
+    {
+        "platform": "TryHackMe",
+        "title": "Franck & Herby",
+        "difficulty": "Medium",
+        "os": "Linux Ubuntu",
+        "date": "2026-07-05",
+        "file": "writeups/thm-Frank_and_Herby.md"
+    }
 ]
