@@ -126,5 +126,14 @@
         "os": "Linux Ubuntu",
         "date": "2026-07-05",
         "file": "writeups/thm-Frank_and_Herby.md"
+    },
+    {
+        "platform": "Root-Me",
+        "category": "Cracking",
+        "title": "ELF C++ - 0 Protection",
+        "difficulty": "Easy",
+        "os": "Linux",
+        "date": "2026-12-30",
+        "file": "writeups/rm_cracking-elf_cpp_0_protection.md"
     }
 ]
