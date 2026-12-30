@@ -8,7 +8,6 @@
 |Date|30/12/2026|
 |Outils|file, checksec, ltrace, strace, radare2|
 
-
 > Le mot de passe est volontairement masqué.
 
 **Aide reçue :** j'ai mené les analyses et lancé les commandes. Une IA (Claude) m'a aidé à lire le désassemblage, à choisir le point d'arrêt et à interpréter la pile. Le détail est indiqué à chaque étape. J'ai converti certaines adresses hexadécimales à la main et je trouvais des nombres de l'ordre de la puissance de 9, soit des entiers en milliards.
