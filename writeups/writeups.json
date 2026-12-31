@@ -139,8 +139,8 @@
     {
         "platform": "CylabAcademy",
         "title": "Buffer Overflow 0",
-        "difficulty": "Easy",
         "category": "Reverse",
+        "difficulty": "Easy",
         "os": "Linux",
         "date": "2026-12-26",
         "file": "writeups/cylabAcademy-reverse-buffer_overflow_0.md"
@@ -148,10 +148,19 @@
     {
         "platform": "CylabAcademy",
         "title": "Buffer Overflow 1",
-        "difficulty": "Easy",
         "category": "Reverse",
+        "difficulty": "Easy",
         "os": "Linux",
         "date": "2026-12-28",
         "file": "writeups/cylabAcademy-reverse-buffer_overflow_1.md"
+    },
+    {
+        "platform": "CylabAcademy",
+        "title": "Picker IV",
+        "category": "Reverse",
+        "difficulty": "Easy",
+        "os": "Linux",
+        "date": "2026-12-22",
+        "file": "writeups/cylabAcademy-reverse-picker_IV.md"
     }
 ]
