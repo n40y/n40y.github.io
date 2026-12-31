@@ -2,7 +2,7 @@
 * **Site** : CylabAcademy
 * **Catégorie** : Reverse Engeneering
 * **Date** :  22/12/26
-* Difficulté: facile
+* **Difficulté**: facile
 ## Contexte
 - Binaire 32 bits, challenge de type "reverse/pwn".
 - Fichiers fournis : exécutable `vuln` + code source `vuln.c`.
