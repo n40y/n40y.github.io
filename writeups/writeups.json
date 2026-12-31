@@ -129,7 +129,6 @@
     },
     {
         "platform": "Root-Me",
-        "category": "Cracking",
         "title": "ELF C++ - 0 Protection",
         "difficulty": "Easy",
         "os": "Linux",
@@ -138,7 +137,6 @@
     },
     {
         "platform": "CylabAcademy",
-        "category": "Reverse/pwn",
         "title": "Buffer Overflow 0",
         "difficulty": "Easy",
         "os": "Linux",
