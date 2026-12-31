@@ -131,7 +131,7 @@
         "platform": "Root-Me",
         "title": "ELF C++ - 0 Protection",
         "difficulty": "Easy",
-        "Category": "cracking/pwn",
+        "category": "cracking/pwn",
         "os": "Linux",
         "date": "2026-12-30",
         "file": "writeups/rm_cracking-elf_cpp_0_protection.md"
@@ -140,9 +140,18 @@
         "platform": "CylabAcademy",
         "title": "Buffer Overflow 0",
         "difficulty": "Easy",
-        "Category": "Reverse",
+        "category": "Reverse",
         "os": "Linux",
         "date": "2026-12-26",
         "file": "writeups/cylabAcademy-reverse-buffer_overflow_0.md"
+    },
+    {
+        "platform": "CylabAcademy",
+        "title": "Buffer Overflow 1",
+        "difficulty": "Easy",
+        "category": "Reverse",
+        "os": "Linux",
+        "date": "2026-12-28",
+        "file": "writeups/cylabAcademy-reverse-buffer_overflow_1.md"
     }
 ]
