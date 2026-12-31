@@ -135,5 +135,13 @@
         "os": "Linux",
         "date": "2026-12-30",
         "file": "writeups/rm_cracking-elf_cpp_0_protection.md"
+    },
+    {
+        "platform": "CylabAcademy",
+        "category": "Reverse/pwn",
+        "title": "Buffer Overflow 0",
+        "os": "linux",
+        "date": "2026-12-26",
+        "file": "writeups/cylabAcad-reverse-buffer_overflow_0.md"
     }
 ]
