@@ -188,7 +188,7 @@ On obtient bien le drapeau.
 Enter the address in hex to jump to, excluding '0x': 4012a1
 You input 0x4012a1
 You won!
-academy{n3v3r_jump_t0_u53r_5uppl13d_4ddr35535_cd521e4c}
+academy{4z3rty}
 ```
 
 ## Outils utilisés:
