@@ -141,7 +141,7 @@
         "category": "Reverse/pwn",
         "title": "Buffer Overflow 0",
         "difficulty": "Easy",
-        "os": "linux",
+        "os": "Linux",
         "date": "2026-12-26",
         "file": "writeups/cylabAcad-reverse-buffer_overflow_0.md"
     }
